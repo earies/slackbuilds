@@ -24,7 +24,7 @@
 cd $(dirname $0) ; CWD=$(pwd)
 
 PRGNAM=slack
-VERSION=${VERSION:-4.52.182}
+VERSION=${VERSION:-4.53.292}
 BUILD=${BUILD:-1}
 TAG=${TAG:-_SBo}
 
