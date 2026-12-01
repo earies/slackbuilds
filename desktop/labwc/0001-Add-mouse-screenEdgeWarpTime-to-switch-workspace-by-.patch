@@ -126,14 +126,15 @@ index 3276124a..ea15e91d 100644
  	} else if (!strcasecmp(nodename, "scrollFactor.mouse")) {
  		/* This is deprecated. Show an error message in post_processing() */
  		set_double(content, &mouse_scroll_factor);
-@@ -1601,6 +1605,8 @@ rcxml_init(void)
+@@ -1614,6 +1618,8 @@ rcxml_init(void)
  	rc.raise_on_focus_delay_ms = 0;
- 
+
  	rc.doubleclick_time = 500;
 +	rc.screen_edge_warp_time = 0;
 +	rc.screen_edge_warp_mouse = false;
- 
- 	rc.tablet.force_mouse_emulation = false;
+ 	rc.hide_cursor = false;
+ 	rc.hide_cursor_delay = 5000;
+
  	rc.tablet.output_name = NULL;
 diff --git a/src/edge-warp.c b/src/edge-warp.c
 new file mode 100644
