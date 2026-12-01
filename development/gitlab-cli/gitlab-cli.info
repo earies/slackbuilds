@@ -1,14 +1,14 @@
 PRGNAM="gitlab-cli"
-VERSION="1.131.0"
+VERSION="1.134.0"
 HOMEPAGE="https://gitlab.com/gitlab-org/cli"
-DOWNLOAD="https://gitlab.com/gitlab-org/cli/-/archive/v1.131.0/cli-v1.131.0.tar.gz \
-          https://gitlab.com/gitlab-org/cli/-/releases/v1.131.0/downloads/glab_1.131.0_linux_386.deb"
-MD5SUM="9e7a98d5bb19e1ad9d48c51b89bf461c \
-        12c32b706fe306741ba3dfb09fe1ea8a"
-DOWNLOAD_x86_64="https://gitlab.com/gitlab-org/cli/-/archive/v1.131.0/cli-v1.131.0.tar.gz \
-                 https://gitlab.com/gitlab-org/cli/-/releases/v1.131.0/downloads/glab_1.131.0_linux_amd64.deb"
-MD5SUM_x86_64="9e7a98d5bb19e1ad9d48c51b89bf461c \
-               bc475f7377bbd1b9d95ec97e79cc98ef"
+DOWNLOAD="https://gitlab.com/gitlab-org/cli/-/archive/v1.134.0/cli-v1.134.0.tar.gz \
+          https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/glab_1.134.0_linux_386.deb"
+MD5SUM="7455db64b4a6d0175e811e171c550d8f \
+        29438bab5aaafd365295223514995de9"
+DOWNLOAD_x86_64="https://gitlab.com/gitlab-org/cli/-/archive/v1.134.0/cli-v1.134.0.tar.gz \
+                 https://gitlab.com/gitlab-org/cli/-/releases/v1.134.0/downloads/glab_1.134.0_linux_amd64.deb"
+MD5SUM_x86_64="7455db64b4a6d0175e811e171c550d8f \
+               090f760ccead0c0ef945457f81371e07"
 REQUIRES=""
 MAINTAINER="Diniz Bortolotto"
 EMAIL="diniz.bortolotto@gmail.com"
