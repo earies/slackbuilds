@@ -23,8 +23,8 @@
 cd $(dirname $0) ; CWD=$(pwd)
 
 PKGNAM=liburing
-VERSION=${VERSION:-20261112_a10946d}
-GITHASH=${GITHASH:-a10946dc51eeababc48ee10baf0d17489f647a80}
+VERSION=${VERSION:-20261211_9fe931b}
+GITHASH=${GITHASH:-9fe931bdba6e752ade760e897e6f9ec712b3a513}
 BUILD=${BUILD:-1}
 
 # Automatically determine the architecture we're building on:
