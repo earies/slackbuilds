@@ -25,8 +25,8 @@
 cd $(dirname $0) ; CWD=$(pwd)
 
 PRGNAM=openvswitch
-VERSION=${VERSION:-20261007_466ceb4}
-GITHASH=${GITHASH:-466ceb401c99d883ec44d637d6908481cddfd377}
+VERSION=${VERSION:-20261218_64638da}
+GITHASH=${GITHASH:-64638dac3fc5d122e01a1236fb8a2d959b9e82e4}
 BUILD=${BUILD:-1}
 TAG=${TAG:-_SBo}
 PKGTYPE=${PKGTYPE:-tgz}
@@ -94,6 +94,7 @@ fi
 
 CFLAGS="$SLKCFLAGS" \
 CXXFLAGS="$SLKCFLAGS" \
+ovs_cv_groff=no \
 ./configure \
   --prefix=/usr \
   --libdir=/usr/lib${LIBDIRSUFFIX} \
